@@ -1,0 +1,124 @@
+@import "./resset.css";
+@import "./fonts.css";
+
+html, body {
+    height: 100%;
+}
+
+.container {
+    max-width: 904px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+/* SECTION HEADER */
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 45px 0 22px 0;
+}
+
+.header__menu {
+    display: flex;
+    gap: 62px;
+}
+
+.header__list {
+    display: flex;
+    gap: 33px;
+    align-items: center;
+}
+
+.header__link {
+    font-family: 'Rubik', Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    color: #31352b;
+    transition: color 0.3s ease;
+}
+.header__link:hover {
+    color: #FF6838
+}
+.header__link:active {
+    color: #e65c30;
+}
+
+.header__icons {
+    display: flex;
+    gap: 35px;
+    align-items: center;
+}
+.header__icons img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+/* SECTION HEADER */
+
+/* -------------------------------- */
+
+/* SECTION HERO */
+#hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* height: calc(100vh - 165px); */
+}
+
+.hero__content {
+    max-width: 340px;
+}
+
+.hero__title {
+    font-family: 'Rubik', Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    font-size: 49px;
+    line-height: 130%;
+    text-transform: uppercase;
+    color: #363853;
+}
+.hero__title span {
+    display: inline-block;
+    color: #ff6838;
+}
+
+.hero__desc {
+    font-family: 'Rubik', Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 150%;
+    color: #31352b;
+    margin-top: 15px;
+}
+
+.hero__buttons {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    margin-top: 23px;
+}
+
+.hero__buttons a {
+    font-family: 'Rubik', Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    color: #31352b;
+    text-decoration: underline;
+    padding: 9px 24px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+.hero__buttons a:hover {
+    background-color: #ff6838;
+    text-decoration: none;
+    color: #fff;
+}
+
+.hero__image {
+    max-width: 100%;
+    height: auto;
+}
+/* SECTION HERO */
+
+/* -------------------------------- */
